@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Tank body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,32c0,-2.2 1.8,-4 4,-4h20c2.2,0 4,1.8 4,4v44c0,2.2 -1.8,4 -4,4h-20c-2.2,0 -4,-1.8 -4,-4z" />
+    <!-- Tank lid/top detail -->
+    <path
+        android:fillColor="#E1F5FE"
+        android:pathData="M44,28h16v3h-16z" />
+    <!-- Water level -->
+    <path
+        android:fillColor="#B3E5FC"
+        android:pathData="M40,55h28v21h-28z" />
+    <!-- Raindrop -->
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M54,38c0,0 -7,11 -7,17a7,7 0 1,0 14,0c0,-6 -7,-17 -7,-17z" />
+</vector>
